@@ -1,0 +1,54 @@
+﻿<Window x:Class="WpfUI.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfUI"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="768" Width="1024">
+    <Window.Resources>
+        <DataTemplate x:Key="TabBodyTemplate">
+            <Grid Margin="10">
+                <local:AnalogClock x:Name="clock"
+                                   HorizontalAlignment="Center"
+                                   VerticalAlignment="Center"
+                                   Opacity="0.4"
+                                   IsHitTestVisible="False" />
+                <ContentPresenter Content="{Binding}" />
+            </Grid>
+        </DataTemplate>
+    </Window.Resources>
+    <Grid>
+
+        <TabControl Background="Transparent"
+                    ContentTemplate="{StaticResource TabBodyTemplate}">
+            <TabItem Header="Sync and Async">
+                <local:ExpSyncAsync />
+            </TabItem>
+            <TabItem Header="Task Completion Source">
+                <local:ExpTaskCompletionSource />
+            </TabItem>
+            <TabItem Header="Cancel with Progress">
+                <local:ExpCancelProgress />
+            </TabItem>
+            <TabItem Header="Cancel with Channel">
+                <local:ExpCancelChannel />
+            </TabItem>
+            <TabItem Header="INotifyCompletion">
+                <local:ExpINotifyCompletion />
+            </TabItem>
+            <TabItem Header="Synchronization Context">
+                <local:ExpSyncContext />
+            </TabItem>
+            <TabItem Header="Semaphore UI">
+                <local:ExpSemaphoreUI />
+            </TabItem>
+            <TabItem Header="Debounce">
+                <local:ExpDebounce />
+            </TabItem>
+            <TabItem Header="Load Images">
+                <local:ExpLoadImages />
+            </TabItem>
+        </TabControl>
+    </Grid>
+</Window>

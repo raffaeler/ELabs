@@ -1,0 +1,31 @@
+﻿<UserControl x:Class="WpfUI.ExpSyncAsync"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:WpfUI"
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Orientation="Vertical" HorizontalAlignment="Left">
+            <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                
+                <TextBlock x:Name="txtThread" Text="" VerticalAlignment="Center" Style="{StaticResource DefaultTextBlockStyle}" />
+                <Button Click="btSync_Click" Content="Sync" Style="{StaticResource DefaultButtonStyle}" />
+                <Button Click="btAsync_Click" Content="Async" Style="{StaticResource DefaultButtonStyle}" />
+                <Button Click="btExperiment_Click" Content="Experiment" Style="{StaticResource DefaultButtonStyle}" />
+
+            </StackPanel>
+        </StackPanel>
+
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+            <TextBlock x:Name="txtContent" TextWrapping="Wrap" Style="{StaticResource DefaultTextBlockStyle}" />
+        </ScrollViewer>
+
+    </Grid>
+</UserControl>
