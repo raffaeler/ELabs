@@ -10,7 +10,7 @@ namespace BenchmarksLab;
 
 
 [MemoryDiagnoser]
-[SimpleJob(RuntimeMoniker.Net80)]
+[SimpleJob(RuntimeMoniker.Net10_0)]
 public class ArrayAllocationVsPoolBenchmark
 {
     [Params(100, 1_000, 10_000, 100_000)]

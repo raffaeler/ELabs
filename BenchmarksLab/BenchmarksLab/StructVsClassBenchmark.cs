@@ -8,7 +8,7 @@ using BenchmarkDotNet.Jobs;
 namespace BenchmarksLab;
 
 [MemoryDiagnoser]
-[SimpleJob(RuntimeMoniker.Net80)]
+[SimpleJob(RuntimeMoniker.Net10_0)]
 public class StructVsClassBenchmark
 {
     [Params(1_000, 100_000)]

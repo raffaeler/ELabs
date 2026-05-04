@@ -4,7 +4,7 @@ using BenchmarkDotNet.Jobs;
 namespace BenchmarksLab;
 
 [MemoryDiagnoser]
-[SimpleJob(RuntimeMoniker.Net80)]
+[SimpleJob(RuntimeMoniker.Net10_0)]
 public class VirtualCallBenchmark
 {
     private ICalculator _interfaceCalc = new DirectCalculator();

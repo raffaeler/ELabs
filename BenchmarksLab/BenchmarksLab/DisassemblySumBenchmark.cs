@@ -14,7 +14,7 @@ namespace BenchmarksLab;
     maxDepth: 1,
     printSource: true,
     exportCombinedDisassemblyReport: true)]
-[SimpleJob(RuntimeMoniker.Net80)]
+[SimpleJob(RuntimeMoniker.Net10_0)]
 public class DisassemblySumBenchmark
 {
     private int[] _field = null!;

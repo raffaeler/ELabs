@@ -4,7 +4,7 @@ using BenchmarkDotNet.Jobs;
 
 namespace BenchmarksLab;
 
-[SimpleJob(RuntimeMoniker.Net80)]
+[SimpleJob(RuntimeMoniker.Net10_0)]
 public class SyncVsAsyncBenchmark
 {
     [Params(100, 1_000, 10_000)]
