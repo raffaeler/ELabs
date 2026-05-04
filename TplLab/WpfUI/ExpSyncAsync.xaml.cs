@@ -49,6 +49,10 @@ public partial class ExpSyncAsync : UserControl
         await Task.Delay(2000);
         var content = await File.ReadAllTextAsync(_filename);
 
+        //var task = Task.Delay(2000)
+        //    .ContinueWith(async _ => await File.ReadAllTextAsync(_filename))
+        //    .ContinueWith;
+
         txtContent.Text = content;
     }
 
